@@ -1,6 +1,6 @@
 # blessing ₊˚⊹♡
 
-data analyst with a growing focus on data science, analytics and automation.
+data analyst with a growing focus on data science and machine learning.
 
 i come from a biomedical science background and currently work across data, reporting and process improvement, with hands-on experience in python, sql, excel and databricks. i’m interested in building thoughtful, useful solutions and developing the technical depth to move further into data science.
 
